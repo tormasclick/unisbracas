@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Export & Import | Unis Bracas Premium Agricultural Products</title>
+    <meta name="description" content="Explore our premium agricultural products: Export East African coffee, avocados, honey, cashews. Import quality apples, oranges, grapes, kiwi.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e69c34',
+                        'primary-dark': '#c78528',
+                        'primary-light': '#f3b14f',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        
+        .product-card:hover .product-img {
+            transform: scale(1.05);
+        }
+        
+        .product-img {
+            transition: transform 0.3s ease;
+        }
+        
+        .tab-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .tab-btn.active {
+            background: #e69c34;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Language Switcher Bar -->
+    <div class="bg-gray-900 text-white py-2">
+        <div class="container mx-auto px-4 flex justify-between items-center text-sm">
+            <div class="flex items-center gap-4">
+                <a href="tel:+254722936335" class="hover:text-primary transition"><i class="fa-solid fa-phone mr-2"></i>+254 722 936335</a>
+                <a href="mailto:info@unisbracas.com" class="hover:text-primary transition"><i class="fa-solid fa-envelope mr-2"></i>info@unisbracas.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-gray-400">Language:</span>
+                <select class="bg-gray-800 text-white px-3 py-1 rounded text-sm border border-gray-700 focus:border-primary focus:outline-none">
+                    <option value="en">English</option>
+                    <option value="zh">中文 (Chinese)</option>
+                    <option value="ar">العربية (Arabic)</option>
+                    <option value="fr">Français</option>
+                    <option value="es">Español</option>
+                    <option value="sw">Kiswahili</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="flex items-center">
+                    <div class="text-2xl font-bold text-gray-900">
+                        <span class="text-primary">Unis</span> Bracas
+                    </div>
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-primary transition">About Us</a>
+                    <div class="relative group">
+                        <a href="products.html" class="text-gray-900 hover:text-primary transition flex items-center font-medium border-b-2 border-primary">
+                            Products <i class="fa-solid fa-chevron-down ml-1 text-xs"></i>
+                        </a>
+                        <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg mt-2 w-48 py-2">
+                            <a href="#exports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Export Products</a>
+                            <a href="#imports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Import Products</a>
+                        </div>
+                    </div>
+                    <a href="gallery.html" class="text-gray-700 hover:text-primary transition">Gallery</a>
+                    <a href="blog.html" class="text-gray-700 hover:text-primary transition">Blog</a>
+                    <a href="faqs.html" class="text-gray-700 hover:text-primary transition">FAQs</a>
+                    <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full transition font-medium">Contact Us</a>
+                </div>
+                
+                <button class="md:hidden text-gray-700" onclick="toggleMobileMenu()">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <div id="mobileMenu" class="hidden md:hidden pb-4">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-primary transition">Home</a>
+                <a href="about.html" class="block py-2 text-gray-700 hover:text-primary transition">About Us</a>
+                <a href="products.html" class="block py-2 text-primary font-medium">Products</a>
+                <a href="gallery.html" class="block py-2 text-gray-700 hover:text-primary transition">Gallery</a>
+                <a href="blog.html" class="block py-2 text-gray-700 hover:text-primary transition">Blog</a>
+                <a href="faqs.html" class="block py-2 text-gray-700 hover:text-primary transition">FAQs</a>
+                <a href="contact.html" class="block py-2 text-primary font-medium">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="relative py-24 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">Our Premium Products</h1>
+            <p class="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
+                Please select your preferred product category
+            </p>
+        </div>
+    </section>
+
+    <!-- Product Category Tabs -->
+    <section class="py-12 bg-gray-50 sticky top-[73px] z-40 shadow-md">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#exports" class="tab-btn bg-primary text-white px-8 py-3 rounded-full text-center font-medium">
+                    <i class="fa-solid fa-plane-departure mr-2"></i> Export Products
+                </a>
+                <a href="#imports" class="tab-btn bg-white hover:bg-gray-100 text-gray-900 px-8 py-3 rounded-full text-center font-medium border-2 border-gray-200">
+                    <i class="fa-solid fa-plane-arrival mr-2"></i> Import Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPORT PRODUCTS SECTION -->
+    <section id="exports" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-primary/10 px-6 py-2 rounded-full mb-4">
+                    <span class="text-primary font-medium">
+                        <i class="fa-solid fa-plane-departure mr-2"></i>EXPORT DIVISION
+                    </span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Premium East African Exports</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    High-quality agricultural products from Kenya, Tanzania & East Africa to global markets
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Coffee -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1652211940752-fb61223427f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBiZWFucyUyMGhhcnZlc3QlMjBBZnJpY2F8ZW58MXx8fHwxNzc0OTYzMjEyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Coffee" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Premium
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Coffee (Arabica & Robusta)</h3>
+                        <p class="text-gray-600 mb-4">East Africa's exquisite coffee with distinct taste profiles and rich aromas.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Kenya:</strong> Medium-full body, black currant notes</li>
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Uganda:</strong> Strong, full-bodied Robusta</li>
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Tanzania:</strong> Bold flavors, rich aroma</li>
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Rwanda:</strong> Creamy body, fruity notes</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-globe mr-1"></i> Middle East, Europe, Asia</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Avocado -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1645682491853-2028a826a571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGF2b2NhZG8lMjBwbGFudGF0aW9uJTIwZmFybXxlbnwxfHx8fDE3NzQ5NjMyMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Avocado" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Fresh
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Avocado (Hass & Fuerte)</h3>
+                        <p class="text-gray-600 mb-4">Prized varieties from Kenya and Tanzania for the global avocado market.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i><strong>Kenya:</strong> March-November harvest</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i><strong>Tanzania:</strong> 15,000+ tons annually</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Longer shelf life, export quality</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Puebla rootstock grafted Hass</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-globe mr-1"></i> Europe, Middle East, Asia, China</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Honey -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1758522965167-42e34a12bf13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvcmdhbmljJTIwaG9uZXklMjBwcm9kdWN0aW9ufGVufDF8fHx8MTc3NDk2MzIxNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Honey" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-amber-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Organic
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Pokot Cactus Honey</h3>
+                        <p class="text-gray-600 mb-4">Dark & light honey from West Pokot region - unique and flavorful.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>100% natural, pure quality</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Remote areas, pollutant-free</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Diverse flora, unique taste</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Sustainable community livelihood</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-globe mr-1"></i> Middle East, Far East Asia</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cashew Nuts -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1756361946161-1cb809eae6cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGNhc2hldyUyMG51dHN8ZW58MXx8fHwxNzc0OTYzMjE0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Cashew Nuts" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Premium
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Cashew Nuts</h3>
+                        <p class="text-gray-600 mb-4">Premium quality Tanzanian cashews with rich flavor.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Superior quality from Tanzania</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Higher prices in world markets</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Premium rich flavor profile</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Ethically sourced & processed</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-globe mr-1"></i> Middle East, Europe, India, China</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mango & Passion Pulp -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1744087180144-bab664b51900?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYW5nbyUyMHB1bHAlMjB0cm9waWNhbHxlbnwxfHx8fDE3NzQ5NjMzODN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Mango Pulp" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-orange-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Processed
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Mango & Passion Pulp</h3>
+                        <p class="text-gray-600 mb-4">High-quality aseptic and organic fruit pulp products.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Apple mangoes (sweetest)</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Kent (tangy and delicious)</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Premium pineapple pulp</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>215kg Drum, 20/10/5kg Box options</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-globe mr-1"></i> Europe, Middle East</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pineapples -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1618434025772-961657d649d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMHBpbmVhcHBsZSUyMHRyb3BpY2FsJTIwZnJ1aXR8ZW58MXx8fHwxNzc0OTYzMjEzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Pineapples" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-yellow-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Fresh
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Pineapples</h3>
+                        <p class="text-gray-600 mb-4">Two premium varieties - Sweet Cayenne and MD2 golden.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Sweet Cayenne variety</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>MD2 with golden yellow skin</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Enhanced sweetness & flavor</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Fresh export quality</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-globe mr-1"></i> Global Markets</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carcass Meat -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1763140446057-9becaa30b868?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwbWVhdCUyMGN1dHN8ZW58MXx8fHwxNzc0OTYzMzgzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Meat" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-red-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Premium
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Premium Carcass Meat</h3>
+                        <p class="text-gray-600 mb-4">Goat and sheep meat from Kenya, Uganda & Tanzania.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Lean, flavorful profile</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Rich, gamey taste</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Traditional grazing practices</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Export quality cuts</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-globe mr-1"></i> Middle East</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPORT PRODUCTS SECTION -->
+    <section id="imports" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-primary/10 px-6 py-2 rounded-full mb-4">
+                    <span class="text-primary font-medium">
+                        <i class="fa-solid fa-plane-arrival mr-2"></i>IMPORT DIVISION
+                    </span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Premium Global Imports</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Quality fruits from trusted suppliers to East African markets
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Apples -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=800" 
+                             alt="Apples" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-red-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Best Sellers
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Premium Apples</h3>
+                        <p class="text-gray-600 mb-4">Best apples in the market from trusted global suppliers.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>South Africa:</strong> Cripp's Pink, Pink Lady®</li>
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Turkey:</strong> Golden Delicious, Royal Gala</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Seasonal brand contracts</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Cold-chain distribution</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-building mr-1"></i> Supermarkets, Hotels, Retailers</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oranges -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1773739686762-140369959d7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMG9yYW5nZXMlMjBjaXRydXN8ZW58MXx8fHwxNzc0ODU0OTg0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Oranges" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-orange-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Fresh
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Quality Oranges</h3>
+                        <p class="text-gray-600 mb-4">Fresh citrus oranges from premium growing regions.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>South Africa:</strong> Premium citrus</li>
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Egypt:</strong> Sweet varieties</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Direct sourcing partnerships</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Temperature-controlled logistics</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-building mr-1"></i> Wholesale & Retail</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grapes -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1631623029126-d7fbc704f757?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxxdWFsaXR5JTIwZ3JhcGVzJTIwdmluZXlhcmR8ZW58MXx8fHwxNzc0OTYzMjE1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Grapes" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Premium
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Sumptuous Grapes</h3>
+                        <p class="text-gray-600 mb-4">Premium table grapes from world-class vineyards.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>South Africa:</strong> Premium varieties</li>
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Egypt:</strong> Sweet table grapes</li>
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Lebanon:</strong> Quality selection</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Multiple variety options</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-building mr-1"></i> Hotels & Supermarkets</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kiwi -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1610917040803-1fccf9623064?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxraXdpJTIwZnJ1aXQlMjBmcmVzaHxlbnwxfHx8fDE3NzQ5NjMxNDF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Kiwi" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Fresh
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Quality Kiwi Fruits</h3>
+                        <p class="text-gray-600 mb-4">Fresh kiwi from the best growing regions worldwide.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>New Zealand:</strong> Premium kiwi</li>
+                            <li><i class="fa-solid fa-location-dot text-primary mr-2"></i><strong>Chile:</strong> Quality selection</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Optimal ripeness guarantee</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Year-round availability</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-building mr-1"></i> Premium Markets</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pears -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1612702651649-d8a97ae00cf1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMHBlYXJzJTIwZnJ1aXR8ZW58MXx8fHwxNzc0OTYzMzgzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Pears" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-yellow-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Quality
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Best Pears Ever</h3>
+                        <p class="text-gray-600 mb-4">Sweet, juicy pears from premium orchards.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Multiple varieties available</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Perfect ripeness standards</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Carefully selected suppliers</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Quality assurance tested</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-building mr-1"></i> Retail Markets</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Onions -->
+                <div class="product-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1543590540-d4f212ad97ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZWQlMjBvbmlvbnMlMjBmcmVzaHxlbnwxfHx8fDE3NzQ5NjMzODR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Onions" 
+                             class="product-img w-full h-full object-cover">
+                        <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Variety
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Different Types of Onions</h3>
+                        <p class="text-gray-600 mb-4">Various onion types for commercial and retail needs.</p>
+                        <ul class="space-y-2 mb-6 text-sm text-gray-600">
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Red onions</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>White onions</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Yellow onions</li>
+                            <li><i class="fa-solid fa-check text-primary mr-2"></i>Bulk packaging options</li>
+                        </ul>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500"><i class="fa-solid fa-building mr-1"></i> Wholesale Markets</span>
+                            <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full text-sm font-medium transition">
+                                Place Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Order Premium Products?</h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Contact us today to discuss your requirements and place your order
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center justify-center">
+                    <i class="fa-solid fa-envelope mr-2"></i> Get In Touch
+                </a>
+                <a href="faqs.html" class="bg-white hover:bg-gray-100 text-gray-900 px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center justify-center">
+                    <i class="fa-solid fa-circle-question mr-2"></i> View FAQs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4"><span class="text-primary">Unis</span> Bracas</h3>
+                    <p class="text-gray-400 mb-4">
+                        Excellence in sustainable agricultural import-export solutions since 2020. 
+                        Connecting East Africa with global markets.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition">About Us</a></li>
+                        <li><a href="products.html" class="text-gray-400 hover:text-primary transition">Products</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-primary transition">Gallery</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-primary transition">Blog</a></li>
+                        <li><a href="faqs.html" class="text-gray-400 hover:text-primary transition">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-primary mr-3 mt-1"></i>
+                            <span>Mogotio 16, Road, Westland, Nairobi</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone text-primary mr-3"></i>
+                            <a href="tel:+254722936335" class="hover:text-primary transition">+254 722 936335</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope text-primary mr-3"></i>
+                            <a href="mailto:info@unisbracas.com" class="hover:text-primary transition">info@unisbracas.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2020-2026 Unis Bracas (UB Holdings). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

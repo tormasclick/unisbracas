@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Unis Bracas | Get In Touch for Premium Agricultural Products</title>
+    <meta name="description" content="Contact Unis Bracas for premium agricultural import-export inquiries. Call +254 722 936335 or email info@unisbracas.com. Located in Nairobi, Kenya.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e69c34',
+                        'primary-dark': '#c78528',
+                        'primary-light': '#f3b14f',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Language Switcher Bar -->
+    <div class="bg-gray-900 text-white py-2">
+        <div class="container mx-auto px-4 flex justify-between items-center text-sm">
+            <div class="flex items-center gap-4">
+                <a href="tel:+254722936335" class="hover:text-primary transition"><i class="fa-solid fa-phone mr-2"></i>+254 722 936335</a>
+                <a href="mailto:info@unisbracas.com" class="hover:text-primary transition"><i class="fa-solid fa-envelope mr-2"></i>info@unisbracas.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-gray-400">Language:</span>
+                <select class="bg-gray-800 text-white px-3 py-1 rounded text-sm border border-gray-700 focus:border-primary focus:outline-none">
+                    <option value="en">English</option>
+                    <option value="zh">中文 (Chinese)</option>
+                    <option value="ar">العربية (Arabic)</option>
+                    <option value="fr">Français</option>
+                    <option value="es">Español</option>
+                    <option value="sw">Kiswahili</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="flex items-center">
+                    <div class="text-2xl font-bold text-gray-900">
+                        <span class="text-primary">Unis</span> Bracas
+                    </div>
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-primary transition">About Us</a>
+                    <div class="relative group">
+                        <a href="products.html" class="text-gray-700 hover:text-primary transition flex items-center">
+                            Products <i class="fa-solid fa-chevron-down ml-1 text-xs"></i>
+                        </a>
+                        <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg mt-2 w-48 py-2">
+                            <a href="products.html#exports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Export Products</a>
+                            <a href="products.html#imports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Import Products</a>
+                        </div>
+                    </div>
+                    <a href="gallery.html" class="text-gray-700 hover:text-primary transition">Gallery</a>
+                    <a href="blog.html" class="text-gray-700 hover:text-primary transition">Blog</a>
+                    <a href="faqs.html" class="text-gray-700 hover:text-primary transition">FAQs</a>
+                    <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full transition font-medium">Contact Us</a>
+                </div>
+                
+                <button class="md:hidden text-gray-700" onclick="toggleMobileMenu()">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <div id="mobileMenu" class="hidden md:hidden pb-4">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-primary transition">Home</a>
+                <a href="about.html" class="block py-2 text-gray-700 hover:text-primary transition">About Us</a>
+                <a href="products.html" class="block py-2 text-gray-700 hover:text-primary transition">Products</a>
+                <a href="gallery.html" class="block py-2 text-gray-700 hover:text-primary transition">Gallery</a>
+                <a href="blog.html" class="block py-2 text-gray-700 hover:text-primary transition">Blog</a>
+                <a href="faqs.html" class="block py-2 text-gray-700 hover:text-primary transition">FAQs</a>
+                <a href="contact.html" class="block py-2 text-primary font-medium">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="relative py-24 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">Get In Touch</h1>
+            <p class="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
+                We're here to help with all your agricultural import and export needs
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Information Cards -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- Phone -->
+                <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-xl transition">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-phone text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Give Us A Call</h3>
+                    <p class="text-gray-600 mb-4">Available Monday - Saturday</p>
+                    <a href="tel:+254722936335" class="text-primary hover:text-primary-dark text-xl font-medium transition">
+                        +254 722 936335
+                    </a>
+                </div>
+
+                <!-- Email -->
+                <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-xl transition">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-envelope text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Send Us A Message</h3>
+                    <p class="text-gray-600 mb-4">We'll respond within 24 hours</p>
+                    <a href="mailto:info@unisbracas.com" class="text-primary hover:text-primary-dark text-xl font-medium transition break-all">
+                        info@unisbracas.com
+                    </a>
+                </div>
+
+                <!-- Location -->
+                <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-xl transition">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-location-dot text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Office Location</h3>
+                    <p class="text-gray-600 mb-4">Visit us in Nairobi</p>
+                    <p class="text-gray-700 font-medium">
+                        Mogotio 16, Road, Westland,<br>
+                        Nairobi, Kenya
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Send Us A Message</h2>
+                    <p class="text-xl text-gray-600">Fill out the form below and we'll get back to you as soon as possible</p>
+                </div>
+
+                <form class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2" for="name">
+                                Full Name <span class="text-red-500">*</span>
+                            </label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
+                                placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2" for="email">
+                                Email Address <span class="text-red-500">*</span>
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
+                                placeholder="john@example.com">
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2" for="phone">
+                                Phone Number <span class="text-red-500">*</span>
+                            </label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
+                                placeholder="+254 XXX XXX XXX">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2" for="company">
+                                Company Name
+                            </label>
+                            <input 
+                                type="text" 
+                                id="company" 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition"
+                                placeholder="Your Company">
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-medium mb-2" for="inquiry-type">
+                            Inquiry Type <span class="text-red-500">*</span>
+                        </label>
+                        <select 
+                            id="inquiry-type" 
+                            required
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition">
+                            <option value="">Select an option</option>
+                            <option value="export">Export Products Inquiry</option>
+                            <option value="import">Import Products Inquiry</option>
+                            <option value="partnership">Partnership Opportunity</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="quote">Request a Quote</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-medium mb-2" for="message">
+                            Message <span class="text-red-500">*</span>
+                        </label>
+                        <textarea 
+                            id="message" 
+                            required
+                            rows="6"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition resize-none"
+                            placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+
+                    <button 
+                        type="submit"
+                        class="w-full bg-primary hover:bg-primary-dark text-white py-4 rounded-full font-medium text-lg transition flex items-center justify-center">
+                        <i class="fa-solid fa-paper-plane mr-2"></i>
+                        Send Message
+                    </button>
+
+                    <p class="text-gray-500 text-sm text-center mt-4">
+                        <i class="fa-solid fa-lock mr-1"></i> Your information is secure and will never be shared with third parties
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Find Us</h2>
+                <p class="text-xl text-gray-600">Located in Westland, Nairobi</p>
+            </div>
+            
+            <div class="bg-gray-200 rounded-2xl overflow-hidden shadow-xl h-96 flex items-center justify-center">
+                <div class="text-center">
+                    <i class="fa-solid fa-map-location-dot text-primary text-6xl mb-4"></i>
+                    <p class="text-gray-700 font-medium text-lg">Mogotio 16, Road, Westland, Nairobi</p>
+                    <p class="text-gray-500 mt-2">Interactive map integration available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Hours -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold mb-4">Business Hours</h2>
+                    <p class="text-xl text-gray-300">We're here to serve you</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gray-800 p-8 rounded-xl">
+                        <h3 class="text-2xl font-bold mb-6 text-primary">Office Hours</h3>
+                        <ul class="space-y-3">
+                            <li class="flex justify-between items-center py-2 border-b border-gray-700">
+                                <span>Monday - Friday</span>
+                                <span class="font-medium">8:00 AM - 6:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center py-2 border-b border-gray-700">
+                                <span>Saturday</span>
+                                <span class="font-medium">9:00 AM - 4:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center py-2">
+                                <span>Sunday</span>
+                                <span class="font-medium text-gray-500">Closed</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gray-800 p-8 rounded-xl">
+                        <h3 class="text-2xl font-bold mb-6 text-primary">Customer Support</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <div>
+                                    <div class="font-medium">24/7 Email Support</div>
+                                    <div class="text-sm text-gray-400">info@unisbracas.com</div>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <div>
+                                    <div class="font-medium">Dedicated Account Managers</div>
+                                    <div class="text-sm text-gray-400">For established clients</div>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <div>
+                                    <div class="font-medium">Emergency Hotline</div>
+                                    <div class="text-sm text-gray-400">For urgent matters</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4"><span class="text-primary">Unis</span> Bracas</h3>
+                    <p class="text-gray-400 mb-4">
+                        Excellence in sustainable agricultural import-export solutions since 2020. 
+                        Connecting East Africa with global markets.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition">About Us</a></li>
+                        <li><a href="products.html" class="text-gray-400 hover:text-primary transition">Products</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-primary transition">Gallery</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-primary transition">Blog</a></li>
+                        <li><a href="faqs.html" class="text-gray-400 hover:text-primary transition">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-primary mr-3 mt-1"></i>
+                            <span>Mogotio 16, Road, Westland, Nairobi</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone text-primary mr-3"></i>
+                            <a href="tel:+254722936335" class="hover:text-primary transition">+254 722 936335</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope text-primary mr-3"></i>
+                            <a href="mailto:info@unisbracas.com" class="hover:text-primary transition">info@unisbracas.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2020-2026 Unis Bracas (UB Holdings). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

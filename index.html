@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unis Bracas - Premium Agricultural Import & Export | Est. 2020</title>
+    <meta name="description" content="Unis Bracas: Excellence in global agricultural trade. Import premium fruits, export East African coffee, avocados, honey & more. Sustainable, ethical, reliable since 2020.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e69c34',
+                        'primary-dark': '#c78528',
+                        'primary-light': '#f3b14f',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(230,156,52,0.3) 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .animate-fadeIn {
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Language Switcher Bar -->
+    <div class="bg-gray-900 text-white py-2">
+        <div class="container mx-auto px-4 flex justify-between items-center text-sm">
+            <div class="flex items-center gap-4">
+                <a href="tel:+254722936335" class="hover:text-primary transition"><i class="fa-solid fa-phone mr-2"></i>+254 722 936335</a>
+                <a href="mailto:info@unisbracas.com" class="hover:text-primary transition"><i class="fa-solid fa-envelope mr-2"></i>info@unisbracas.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-gray-400">Language:</span>
+                <select class="bg-gray-800 text-white px-3 py-1 rounded text-sm border border-gray-700 focus:border-primary focus:outline-none">
+                    <option value="en">English</option>
+                    <option value="zh">中文 (Chinese)</option>
+                    <option value="ar">العربية (Arabic)</option>
+                    <option value="fr">Français</option>
+                    <option value="es">Español</option>
+                    <option value="sw">Kiswahili</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="flex items-center">
+                    <div class="text-2xl font-bold text-gray-900">
+                        <span class="text-primary">Unis</span> Bracas
+                    </div>
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-900 hover:text-primary transition font-medium border-b-2 border-primary">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-primary transition">About Us</a>
+                    <div class="relative group">
+                        <a href="products.html" class="text-gray-700 hover:text-primary transition flex items-center">
+                            Products <i class="fa-solid fa-chevron-down ml-1 text-xs"></i>
+                        </a>
+                        <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg mt-2 w-48 py-2">
+                            <a href="products.html#exports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Export Products</a>
+                            <a href="products.html#imports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Import Products</a>
+                        </div>
+                    </div>
+                    <a href="gallery.html" class="text-gray-700 hover:text-primary transition">Gallery</a>
+                    <a href="blog.html" class="text-gray-700 hover:text-primary transition">Blog</a>
+                    <a href="faqs.html" class="text-gray-700 hover:text-primary transition">FAQs</a>
+                    <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full transition font-medium">Contact Us</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-gray-700" onclick="toggleMobileMenu()">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden pb-4">
+                <a href="index.html" class="block py-2 text-primary font-medium">Home</a>
+                <a href="about.html" class="block py-2 text-gray-700 hover:text-primary transition">About Us</a>
+                <a href="products.html" class="block py-2 text-gray-700 hover:text-primary transition">Products</a>
+                <a href="gallery.html" class="block py-2 text-gray-700 hover:text-primary transition">Gallery</a>
+                <a href="blog.html" class="block py-2 text-gray-700 hover:text-primary transition">Blog</a>
+                <a href="faqs.html" class="block py-2 text-gray-700 hover:text-primary transition">FAQs</a>
+                <a href="contact.html" class="block py-2 text-primary font-medium">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center text-white">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1760566050127-d8c22131df32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnbG9iYWwlMjB0cmFkZSUyMHNoaXBwaW5nJTIwY29udGFpbmVyc3xlbnwxfHx8fDE3NzQ5NjMyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                 alt="Global Trade" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 z-10 text-center animate-fadeIn">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                Sustainability, Reliability,<br>
+                <span class="text-primary">Excellence in Global Trade</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-200 max-w-3xl mx-auto">
+                Premium Agricultural Import & Export Solutions Since 2020
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="products.html" class="bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center">
+                    View Products <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+                <a href="contact.html" class="bg-white hover:bg-gray-100 text-gray-900 px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center">
+                    Contact Us <i class="fa-solid fa-phone ml-2"></i>
+                </a>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <i class="fa-solid fa-chevron-down text-3xl text-primary"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Two Fronts Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Business Divisions</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Comprehensive import and export solutions tailored to global market demands</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Export Division -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1645682491853-2028a826a571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGF2b2NhZG8lMjBwbGFudGF0aW9uJTIwZmFybXxlbnwxfHx8fDE3NzQ5NjMyMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Export Products" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-3xl font-bold text-white mb-2">
+                                <i class="fa-solid fa-plane-departure mr-2 text-primary"></i>
+                                Export Division
+                            </h3>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-gray-600 mb-6">Premium East African agricultural products to global markets</p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Fresh Avocados (Hass & Fuerte)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Premium Coffee (Arabica & Robusta)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Pokot Cactus Honey & Specialty Products</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Mango & Passion Pulp (Aseptic)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Cashew Nuts, Pineapples & Premium Meat</span>
+                            </li>
+                        </ul>
+                        <a href="products.html#exports" class="inline-flex items-center text-primary hover:text-primary-dark font-medium transition">
+                            Explore Export Products <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Import Division -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1631623029126-d7fbc704f757?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxxdWFsaXR5JTIwZ3JhcGVzJTIwdmluZXlhcmR8ZW58MXx8fHwxNzc0OTYzMjE1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                             alt="Import Products" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <h3 class="text-3xl font-bold text-white mb-2">
+                                <i class="fa-solid fa-plane-arrival mr-2 text-primary"></i>
+                                Import Division
+                            </h3>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-gray-600 mb-6">High-quality fruits from trusted global suppliers to East African markets</p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Premium Apples (South Africa, Turkey)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Fresh Oranges (South Africa, Egypt)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Quality Grapes (South Africa, Egypt, Lebanon)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Fresh Kiwi (New Zealand, Chile)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check-circle text-primary mr-3 mt-1"></i>
+                                <span>Cold-Chain Distribution to Supermarkets & Hotels</span>
+                            </li>
+                        </ul>
+                        <a href="products.html#imports" class="inline-flex items-center text-primary hover:text-primary-dark font-medium transition">
+                            Explore Import Products <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                        Why Choose <span class="text-primary">Unis Bracas</span>?
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Our commitment to excellence, sustainability, and customer satisfaction sets us apart in the agricultural import-export industry.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                                <i class="fa-solid fa-leaf text-primary text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Sustainable Practices</h3>
+                                <p class="text-gray-600">Ethical sourcing, eco-friendly packaging, and support for local communities</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                                <i class="fa-solid fa-shield-halved text-primary text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Quality Assurance</h3>
+                                <p class="text-gray-600">GAP, HACCP, ISO 22000 certified with full traceability from farm to shipment</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                                <i class="fa-solid fa-truck-fast text-primary text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Reliable Supply Chain</h3>
+                                <p class="text-gray-600">Advanced cold-chain logistics ensuring freshness from source to destination</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                                <i class="fa-solid fa-rotate-left text-primary text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Buy-Back Guarantee</h3>
+                                <p class="text-gray-600">Unique return policy for unsold fresh products - we stand behind our quality</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <a href="about.html" class="bg-primary hover:bg-primary-dark text-white px-8 py-3 rounded-full font-medium transition inline-flex items-center">
+                            Learn More About Us <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1745847768380-2caeadbb3b71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGhhbmRzaGFrZSUyMHBhcnRuZXJzaGlwfGVufDF8fHx8MTc3NDk1MDA3OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Partnership" 
+                         class="rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-6 -right-6 bg-primary text-white p-6 rounded-xl shadow-xl">
+                        <div class="text-4xl font-bold">2020</div>
+                        <div class="text-sm">Est. Since</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-5xl font-bold mb-2">5+</div>
+                    <div class="text-lg opacity-90">Countries Sourcing</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2">15+</div>
+                    <div class="text-lg opacity-90">Product Categories</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2">100%</div>
+                    <div class="text-lg opacity-90">Quality Certified</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2">24/7</div>
+                    <div class="text-lg opacity-90">Customer Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Start Your Premium Export-Import Journey?</h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Let us be your trusted partner in bringing the finest agricultural products to your market
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center justify-center">
+                    <i class="fa-solid fa-envelope mr-2"></i> Get In Touch
+                </a>
+                <a href="products.html" class="bg-white hover:bg-gray-100 text-gray-900 px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center justify-center">
+                    <i class="fa-solid fa-box mr-2"></i> View Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4"><span class="text-primary">Unis</span> Bracas</h3>
+                    <p class="text-gray-400 mb-4">
+                        Excellence in sustainable agricultural import-export solutions since 2020. 
+                        Connecting East Africa with global markets.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition">About Us</a></li>
+                        <li><a href="products.html" class="text-gray-400 hover:text-primary transition">Products</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-primary transition">Gallery</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-primary transition">Blog</a></li>
+                        <li><a href="faqs.html" class="text-gray-400 hover:text-primary transition">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-primary mr-3 mt-1"></i>
+                            <span>Mogotio 16, Road, Westland, Nairobi</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone text-primary mr-3"></i>
+                            <a href="tel:+254722936335" class="hover:text-primary transition">+254 722 936335</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope text-primary mr-3"></i>
+                            <a href="mailto:info@unisbracas.com" class="hover:text-primary transition">info@unisbracas.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2020-2026 Unis Bracas (UB Holdings). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

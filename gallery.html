@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Unis Bracas | Our Products & Operations</title>
+    <meta name="description" content="Explore Unis Bracas gallery showcasing our premium agricultural products, farming partners, processing facilities, and export operations.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e69c34',
+                        'primary-dark': '#c78528',
+                        'primary-light': '#f3b14f',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+        
+        .gallery-item img {
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Language Switcher Bar -->
+    <div class="bg-gray-900 text-white py-2">
+        <div class="container mx-auto px-4 flex justify-between items-center text-sm">
+            <div class="flex items-center gap-4">
+                <a href="tel:+254722936335" class="hover:text-primary transition"><i class="fa-solid fa-phone mr-2"></i>+254 722 936335</a>
+                <a href="mailto:info@unisbracas.com" class="hover:text-primary transition"><i class="fa-solid fa-envelope mr-2"></i>info@unisbracas.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-gray-400">Language:</span>
+                <select class="bg-gray-800 text-white px-3 py-1 rounded text-sm border border-gray-700 focus:border-primary focus:outline-none">
+                    <option value="en">English</option>
+                    <option value="zh">中文 (Chinese)</option>
+                    <option value="ar">العربية (Arabic)</option>
+                    <option value="fr">Français</option>
+                    <option value="es">Español</option>
+                    <option value="sw">Kiswahili</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="flex items-center">
+                    <div class="text-2xl font-bold text-gray-900">
+                        <span class="text-primary">Unis</span> Bracas
+                    </div>
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-primary transition">About Us</a>
+                    <div class="relative group">
+                        <a href="products.html" class="text-gray-700 hover:text-primary transition flex items-center">
+                            Products <i class="fa-solid fa-chevron-down ml-1 text-xs"></i>
+                        </a>
+                        <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg mt-2 w-48 py-2">
+                            <a href="products.html#exports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Export Products</a>
+                            <a href="products.html#imports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Import Products</a>
+                        </div>
+                    </div>
+                    <a href="gallery.html" class="text-gray-900 hover:text-primary transition font-medium border-b-2 border-primary">Gallery</a>
+                    <a href="blog.html" class="text-gray-700 hover:text-primary transition">Blog</a>
+                    <a href="faqs.html" class="text-gray-700 hover:text-primary transition">FAQs</a>
+                    <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full transition font-medium">Contact Us</a>
+                </div>
+                
+                <button class="md:hidden text-gray-700" onclick="toggleMobileMenu()">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <div id="mobileMenu" class="hidden md:hidden pb-4">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-primary transition">Home</a>
+                <a href="about.html" class="block py-2 text-gray-700 hover:text-primary transition">About Us</a>
+                <a href="products.html" class="block py-2 text-gray-700 hover:text-primary transition">Products</a>
+                <a href="gallery.html" class="block py-2 text-primary font-medium">Gallery</a>
+                <a href="blog.html" class="block py-2 text-gray-700 hover:text-primary transition">Blog</a>
+                <a href="faqs.html" class="block py-2 text-gray-700 hover:text-primary transition">FAQs</a>
+                <a href="contact.html" class="block py-2 text-primary font-medium">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="relative py-24 bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">Our Gallery</h1>
+            <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto">
+                A visual journey through our products, operations, and partnerships
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="filterGallery('all')" class="filter-btn active bg-primary text-white px-6 py-3 rounded-full font-medium transition">
+                    All Photos
+                </button>
+                <button onclick="filterGallery('products')" class="filter-btn bg-white hover:bg-primary hover:text-white text-gray-700 px-6 py-3 rounded-full font-medium transition border-2 border-gray-200">
+                    Products
+                </button>
+                <button onclick="filterGallery('farming')" class="filter-btn bg-white hover:bg-primary hover:text-white text-gray-700 px-6 py-3 rounded-full font-medium transition border-2 border-gray-200">
+                    Farming & Harvesting
+                </button>
+                <button onclick="filterGallery('operations')" class="filter-btn bg-white hover:bg-primary hover:text-white text-gray-700 px-6 py-3 rounded-full font-medium transition border-2 border-gray-200">
+                    Operations
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="galleryGrid">
+                
+                <!-- Product Images -->
+                <div class="gallery-item category-products category-all">
+                    <img src="https://images.unsplash.com/photo-1645682491853-2028a826a571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGF2b2NhZG8lMjBwbGFudGF0aW9uJTIwZmFybXxlbnwxfHx8fDE3NzQ5NjMyMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Fresh Avocados" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Premium Avocados</h3>
+                            <p class="text-sm opacity-90">Hass & Fuerte varieties</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-products category-all">
+                    <img src="https://images.unsplash.com/photo-1652211940752-fb61223427f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBiZWFucyUyMGhhcnZlc3QlMjBBZnJpY2F8ZW58MXx8fHwxNzc0OTYzMjEyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Coffee Beans" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">East African Coffee</h3>
+                            <p class="text-sm opacity-90">Arabica & Robusta</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-products category-all">
+                    <img src="https://images.unsplash.com/photo-1758522965167-42e34a12bf13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvcmdhbmljJTIwaG9uZXklMjBwcm9kdWN0aW9ufGVufDF8fHx8MTc3NDk2MzIxNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Organic Honey" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Pokot Cactus Honey</h3>
+                            <p class="text-sm opacity-90">100% Natural & Pure</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-products category-all">
+                    <img src="https://images.unsplash.com/photo-1618434025772-961657d649d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMHBpbmVhcHBsZSUyMHRyb3BpY2FsJTIwZnJ1aXR8ZW58MXx8fHwxNzc0OTYzMjEzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Fresh Pineapples" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Premium Pineapples</h3>
+                            <p class="text-sm opacity-90">Sweet Cayenne & MD2</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-products category-all">
+                    <img src="https://images.unsplash.com/photo-1631623029126-d7fbc704f757?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxxdWFsaXR5JTIwZ3JhcGVzJTIwdmluZXlhcmR8ZW58MXx8fHwxNzc0OTYzMjE1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Quality Grapes" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Imported Grapes</h3>
+                            <p class="text-sm opacity-90">Premium Table Grapes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-products category-all">
+                    <img src="https://images.unsplash.com/photo-1756361946161-1cb809eae6cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGNhc2hldyUyMG51dHN8ZW58MXx8fHwxNzc0OTYzMjE0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Cashew Nuts" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Premium Cashew Nuts</h3>
+                            <p class="text-sm opacity-90">Tanzania's Finest</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Farming & Harvesting -->
+                <div class="gallery-item category-farming category-all">
+                    <img src="https://images.unsplash.com/photo-1473605768212-7e1f2c756179?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYXJtZXJzJTIwaGFydmVzdGluZyUyMGNyb3BzJTIwQWZyaWNhfGVufDF8fHx8MTc3NDk2MzYwN3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Farmers Harvesting" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Local Farmers</h3>
+                            <p class="text-sm opacity-90">Partnering with East African communities</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-farming category-all">
+                    <img src="https://images.unsplash.com/photo-1721928005280-a5ac7cc2c50d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdXN0YWluYWJsZSUyMGZhcm1pbmclMjBwcmFjdGljZXN8ZW58MXx8fHwxNzc0OTYzNjA4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Sustainable Farming" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Sustainable Practices</h3>
+                            <p class="text-sm opacity-90">Eco-friendly agriculture</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-farming category-all">
+                    <img src="https://images.unsplash.com/photo-1552841287-6a0e47282441?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxxdWFsaXR5JTIwaW5zcGVjdGlvbiUyMHByb2R1Y2V8ZW58MXx8fHwxNzc0OTYzNjA4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Quality Inspection" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Quality Inspection</h3>
+                            <p class="text-sm opacity-90">Rigorous quality standards</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Operations -->
+                <div class="gallery-item category-operations category-all">
+                    <img src="https://images.unsplash.com/photo-1764875471713-1fa99cc3d3e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhZ3JpY3VsdHVyYWwlMjBwcm9jZXNzaW5nJTIwZmFjaWxpdHl8ZW58MXx8fHwxNzc0OTYzNjA3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Processing Facility" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Processing Facilities</h3>
+                            <p class="text-sm opacity-90">State-of-the-art equipment</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-operations category-all">
+                    <img src="https://images.unsplash.com/photo-1741739813128-cb658a9a0f9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2xkJTIwc3RvcmFnZSUyMHdhcmVob3VzZXxlbnwxfHx8fDE3NzQ5MDA3MDV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Cold Storage" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Cold Storage</h3>
+                            <p class="text-sm opacity-90">Temperature-controlled logistics</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item category-operations category-all">
+                    <img src="https://images.unsplash.com/photo-1703977883249-d959f2b0c1ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxleHBvcnQlMjBzaGlwcGluZyUyMGNvbnRhaW5lcnMlMjBwb3J0fGVufDF8fHx8MTc3NDk2MzYwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Export Operations" 
+                         class="w-full h-80 object-cover">
+                    <div class="gallery-overlay">
+                        <div class="text-white">
+                            <h3 class="text-xl font-bold mb-1">Export Operations</h3>
+                            <p class="text-sm opacity-90">Global shipping network</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Interested in Our Products?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto opacity-90">
+                Explore our full product catalog and get in touch to place your order
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="products.html" class="bg-white hover:bg-gray-100 text-gray-900 px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center justify-center">
+                    <i class="fa-solid fa-box mr-2"></i> View All Products
+                </a>
+                <a href="contact.html" class="bg-gray-900 hover:bg-gray-800 text-white px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center justify-center">
+                    <i class="fa-solid fa-phone mr-2"></i> Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4"><span class="text-primary">Unis</span> Bracas</h3>
+                    <p class="text-gray-400 mb-4">
+                        Excellence in sustainable agricultural import-export solutions since 2020. 
+                        Connecting East Africa with global markets.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition">About Us</a></li>
+                        <li><a href="products.html" class="text-gray-400 hover:text-primary transition">Products</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-primary transition">Gallery</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-primary transition">Blog</a></li>
+                        <li><a href="faqs.html" class="text-gray-400 hover:text-primary transition">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-primary mr-3 mt-1"></i>
+                            <span>Mogotio 16, Road, Westland, Nairobi</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone text-primary mr-3"></i>
+                            <a href="tel:+254722936335" class="hover:text-primary transition">+254 722 936335</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope text-primary mr-3"></i>
+                            <a href="mailto:info@unisbracas.com" class="hover:text-primary transition">info@unisbracas.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2020-2026 Unis Bracas (UB Holdings). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.filter-btn');
+            
+            buttons.forEach(btn => {
+                btn.classList.remove('active', 'bg-primary', 'text-white');
+                btn.classList.add('bg-white', 'text-gray-700', 'border-2', 'border-gray-200');
+            });
+            
+            event.target.classList.add('active', 'bg-primary', 'text-white');
+            event.target.classList.remove('bg-white', 'text-gray-700', 'border-2', 'border-gray-200');
+            
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(`category-${category}`)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

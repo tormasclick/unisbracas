@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Unis Bracas - Our Story & Mission | Premium Agricultural Export</title>
+    <meta name="description" content="Founded in 2020, Unis Bracas delivers excellence in sustainable agricultural trade. Learn about our mission, values, and commitment to quality.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e69c34',
+                        'primary-dark': '#c78528',
+                        'primary-light': '#f3b14f',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Language Switcher Bar -->
+    <div class="bg-gray-900 text-white py-2">
+        <div class="container mx-auto px-4 flex justify-between items-center text-sm">
+            <div class="flex items-center gap-4">
+                <a href="tel:+254722936335" class="hover:text-primary transition"><i class="fa-solid fa-phone mr-2"></i>+254 722 936335</a>
+                <a href="mailto:info@unisbracas.com" class="hover:text-primary transition"><i class="fa-solid fa-envelope mr-2"></i>info@unisbracas.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-gray-400">Language:</span>
+                <select class="bg-gray-800 text-white px-3 py-1 rounded text-sm border border-gray-700 focus:border-primary focus:outline-none">
+                    <option value="en">English</option>
+                    <option value="zh">中文 (Chinese)</option>
+                    <option value="ar">العربية (Arabic)</option>
+                    <option value="fr">Français</option>
+                    <option value="es">Español</option>
+                    <option value="sw">Kiswahili</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="index.html" class="flex items-center">
+                    <div class="text-2xl font-bold text-gray-900">
+                        <span class="text-primary">Unis</span> Bracas
+                    </div>
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition">Home</a>
+                    <a href="about.html" class="text-gray-900 hover:text-primary transition font-medium border-b-2 border-primary">About Us</a>
+                    <div class="relative group">
+                        <a href="products.html" class="text-gray-700 hover:text-primary transition flex items-center">
+                            Products <i class="fa-solid fa-chevron-down ml-1 text-xs"></i>
+                        </a>
+                        <div class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg mt-2 w-48 py-2">
+                            <a href="products.html#exports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Export Products</a>
+                            <a href="products.html#imports" class="block px-4 py-2 text-gray-700 hover:bg-primary hover:text-white transition">Import Products</a>
+                        </div>
+                    </div>
+                    <a href="gallery.html" class="text-gray-700 hover:text-primary transition">Gallery</a>
+                    <a href="blog.html" class="text-gray-700 hover:text-primary transition">Blog</a>
+                    <a href="faqs.html" class="text-gray-700 hover:text-primary transition">FAQs</a>
+                    <a href="contact.html" class="bg-primary hover:bg-primary-dark text-white px-6 py-2 rounded-full transition font-medium">Contact Us</a>
+                </div>
+                
+                <button class="md:hidden text-gray-700" onclick="toggleMobileMenu()">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <div id="mobileMenu" class="hidden md:hidden pb-4">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-primary transition">Home</a>
+                <a href="about.html" class="block py-2 text-primary font-medium">About Us</a>
+                <a href="products.html" class="block py-2 text-gray-700 hover:text-primary transition">Products</a>
+                <a href="gallery.html" class="block py-2 text-gray-700 hover:text-primary transition">Gallery</a>
+                <a href="blog.html" class="block py-2 text-gray-700 hover:text-primary transition">Blog</a>
+                <a href="faqs.html" class="block py-2 text-gray-700 hover:text-primary transition">FAQs</a>
+                <a href="contact.html" class="block py-2 text-primary font-medium">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="relative py-24 bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">About Unis Bracas</h1>
+            <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto">
+                Your trusted source for premium agricultural exports and imports since 2020
+            </p>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 mb-16">
+                <div class="bg-gradient-to-br from-primary to-primary-dark text-white p-12 rounded-2xl shadow-xl">
+                    <i class="fa-solid fa-bullseye text-5xl mb-6 opacity-80"></i>
+                    <h2 class="text-3xl font-bold mb-4">Our Mission</h2>
+                    <p class="text-lg leading-relaxed">
+                        Deliver excellence, sustainability, and reliability in global trade. We are committed to providing premium agricultural products while supporting local communities and maintaining the highest quality standards.
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-gray-900 to-gray-800 text-white p-12 rounded-2xl shadow-xl">
+                    <i class="fa-solid fa-eye text-5xl mb-6 opacity-80 text-primary"></i>
+                    <h2 class="text-3xl font-bold mb-4">Our Vision</h2>
+                    <p class="text-lg leading-relaxed">
+                        Enrich the business community through sustainable, innovative solutions that empower growth and contribute to a brighter future for East Africa and beyond.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Our Story</h2>
+                    <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                </div>
+                
+                <div class="bg-white p-8 md:p-12 rounded-2xl shadow-lg">
+                    <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                        <span class="text-primary font-bold text-2xl">Founded in 2020</span>, Unis Bracas has rapidly developed a reputation for high-quality products and excellent customer service. We are your trusted source for premium agricultural exports from Kenya, Tanzania, and across East Africa to global markets.
+                    </p>
+                    
+                    <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                        We specialize in delivering top-quality produce to customers worldwide, serving retail supermarkets, wholesale distributors, and food service establishments including restaurants, hotels, and catering companies.
+                    </p>
+                    
+                    <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                        Our commitment to <strong class="text-primary">excellence, sustainability, and customer satisfaction</strong> sets us apart in the agricultural import-export industry. With a wide range of premium products and an unwavering dedication to quality, we have become a trusted partner for businesses around the world.
+                    </p>
+                    
+                    <div class="bg-primary/10 border-l-4 border-primary p-6 rounded mt-8">
+                        <p class="text-lg text-gray-800 italic">
+                            "Our unique value proposition lies in our ethical sourcing, sustainable practices, reliable supply chain, and our exclusive buy-back/return policy for unsold fresh products - a guarantee that demonstrates our confidence in quality."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Core Values</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">The principles that guide everything we do</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl card-hover text-center">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-award text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Excellence</h3>
+                    <p class="text-gray-600">
+                        We maintain the highest standards in product quality, service delivery, and customer relationships.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl card-hover text-center">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-leaf text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Sustainability</h3>
+                    <p class="text-gray-600">
+                        Environmental responsibility and sustainable farming practices are at the heart of our operations.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl card-hover text-center">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-handshake text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Reliability</h3>
+                    <p class="text-gray-600">
+                        Consistent quality, timely delivery, and dependable partnerships you can count on.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl card-hover text-center">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-heart text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Ethical Sourcing</h3>
+                    <p class="text-gray-600">
+                        Fair trade practices and support for local farming communities across East Africa.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl card-hover text-center">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-users text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Customer Focus</h3>
+                    <p class="text-gray-600">
+                        Dedicated support and customized solutions for retail, wholesale, and food service clients.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl card-hover text-center">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-lightbulb text-primary text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Innovation</h3>
+                    <p class="text-gray-600">
+                        Continuous improvement in processes, technology, and value-added product development.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Quality -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Quality Assurance & Certifications</h2>
+                <p class="text-xl text-gray-300 max-w-2xl mx-auto">Committed to the highest international standards</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-primary/20 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-certificate text-primary text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">GAP Certified</h3>
+                    <p class="text-gray-400">Good Agricultural Practices</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-primary/20 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-shield-halved text-primary text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">HACCP</h3>
+                    <p class="text-gray-400">Food Safety Standards</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-primary/20 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-check-double text-primary text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">ISO 22000</h3>
+                    <p class="text-gray-400">Food Safety Management</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-primary/20 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa-solid fa-route text-primary text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Full Traceability</h3>
+                    <p class="text-gray-400">Farm to Shipment Tracking</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Experience Excellence with Unis Bracas</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto opacity-90">
+                Let us be your partner in bringing the finest produce to your market
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="products.html" class="bg-white hover:bg-gray-100 text-gray-900 px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center justify-center">
+                    <i class="fa-solid fa-box mr-2"></i> View Products
+                </a>
+                <a href="contact.html" class="bg-gray-900 hover:bg-gray-800 text-white px-8 py-4 rounded-full text-lg font-medium transition inline-flex items-center justify-center">
+                    <i class="fa-solid fa-phone mr-2"></i> Contact Us Today
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4"><span class="text-primary">Unis</span> Bracas</h3>
+                    <p class="text-gray-400 mb-4">
+                        Excellence in sustainable agricultural import-export solutions since 2020. 
+                        Connecting East Africa with global markets.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-primary p-3 rounded-full transition">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition">About Us</a></li>
+                        <li><a href="products.html" class="text-gray-400 hover:text-primary transition">Products</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-primary transition">Gallery</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-primary transition">Blog</a></li>
+                        <li><a href="faqs.html" class="text-gray-400 hover:text-primary transition">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-primary mr-3 mt-1"></i>
+                            <span>Mogotio 16, Road, Westland, Nairobi</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone text-primary mr-3"></i>
+                            <a href="tel:+254722936335" class="hover:text-primary transition">+254 722 936335</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope text-primary mr-3"></i>
+                            <a href="mailto:info@unisbracas.com" class="hover:text-primary transition">info@unisbracas.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2020-2026 Unis Bracas (UB Holdings). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
